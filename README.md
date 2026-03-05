@@ -1,36 +1,102 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛍️ DevClub Store
 
-## Getting Started
+Landing page interativa de produtos desenvolvida com **Next.js, React, TypeScript e TailwindCSS**.
 
-First, run the development server:
+O projeto apresenta produtos com troca dinâmica de conteúdo, simulando a experiência de navegação entre diferentes itens dentro de uma interface moderna.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+# 🚀 Tecnologias utilizadas
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Next.js
+- React
+- TypeScript
+- TailwindCSS
+- CSS
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+# ⚙️ Funcionalidades
 
-To learn more about Next.js, take a look at the following resources:
+- Layout moderno de landing page
+- Navegação entre produtos
+- Troca dinâmica de conteúdo
+- Controle de estado com React
+- Animações de entrada para imagem e texto
+- Estrutura baseada em componentes
+- Organização de dados em arquivo separado
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# 🧩 Estrutura de componentes
 
-## Deploy on Vercel
+components/
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Header  
+Main  
+Footer
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+# 📂 Estrutura do projeto
+
+app/
+
+page.tsx  
+globals.css
+
+components/
+
+Header.tsx  
+Main.tsx  
+Footer.tsx
+
+data/
+
+data.ts
+
+public/
+
+img/
+
+---
+
+# 💡 Conceitos aplicados
+
+- Componentização em React
+- Estrutura com App Router do Next.js
+- Uso de `useState` para controle da interface
+- Manipulação dinâmica de dados
+- Animações com CSS
+- Layout moderno com TailwindCSS
+- Organização de código escalável
+
+---
+
+# ▶️ Como rodar o projeto
+
+1. Clone o repositório: git clone https://github.com/Felipe-de-Lima-Passarelli/devclub_store
+
+2. Entre na pasta do projeto: cd devclub-store
+
+3. Instale as dependências: npm install
+
+4. Execute o projeto: npm run dev
+
+5. Acesse: http://localhost:3000
+
+---
+
+# 👨‍💻 Autor
+
+Felipe de Lima Passarelli  
+Desenvolvedor Front-End focado em evolução contínua e boas práticas.
+
+GitHub:
+https://github.com/Felipe-de-Lima-Passarelli
+
+---
+
+# 📄 Licença
+
+Este projeto está sob a licença MIT.
